@@ -93,7 +93,7 @@ export const homeContent = {
 		internshipsTitle: '实习经历',
 		internships: [
 			{
-				period: '2026.08 – 至今',
+				period: '2026.08 – 2026.12',
 				location: '北京 · 启元实验室',
 				institution: '清华大学自然语言处理与社会人文计算实验室（THUNLP）',
 				role: '科研实习生',
@@ -177,7 +177,7 @@ export const homeContent = {
 				period: '2026.11.12 – 2026.11.15',
 				title: '第十四届全国社会媒体处理大会（SMP 2026）',
 				city: '北京',
-				institution: '中国传媒大学承办',
+				institution: '中国传媒大学',
 				institutionFull: undefined,
 				status: undefined,
 			},
@@ -269,7 +269,7 @@ export const homeContent = {
 		internshipsTitle: 'Research Experience',
 		internships: [
 			{
-				period: 'Aug. 2026 – Present',
+				period: 'Aug. 2026 – Dec. 2026',
 				location: 'Beijing · Qiyuan Laboratory',
 				institution: 'Tsinghua University Natural Language Processing and Social Computing Lab (THUNLP)',
 				role: 'Research Intern',
@@ -353,7 +353,7 @@ export const homeContent = {
 				period: 'Nov. 12, 2026 – Nov. 15, 2026',
 				title: '14th China National Conference on Social Media Processing (SMP 2026)',
 				city: 'Beijing',
-				institution: 'Hosted by Communication University of China',
+				institution: 'Communication University of China',
 				institutionFull: undefined,
 				status: undefined,
 			},
