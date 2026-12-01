@@ -200,6 +200,8 @@ export const homeContent = {
 		],
 		honorsTitle: '奖励与荣誉',
 		honors: [
+			'南开大学“三好学生”（2026.09）',
+			'南开大学专项奖学金（学术竞赛类，2026.09）',
 			'南开大学陈省身新生奖学金（2025.09）',
 			'南开大学公能奖学金（2025.09）',
 			'南开大学推免奖学金（2025.09）',
@@ -374,6 +376,8 @@ export const homeContent = {
 		],
 		honorsTitle: 'Awards and Honors',
 		honors: [
+			'Merit Student, Nankai University (Sep. 2026)',
+			'Special Scholarship (Academic Competition Category), Nankai University (Sep. 2026)',
 			'Shiing-Shen Chern Freshman Scholarship, Nankai University (Sep. 2025)',
 			'Gongneng Scholarship, Nankai University (Sep. 2025)',
 			'Graduate Recommendation Scholarship, Nankai University (Sep. 2025)',
