@@ -174,6 +174,14 @@ export const homeContent = {
 		academicActivitiesTitle: '学术交流与活动',
 		academicActivities: [
 			{
+				period: '2026.11.12 – 2026.11.15',
+				title: '第十四届全国社会媒体处理大会（SMP 2026）',
+				city: '北京',
+				institution: '中国传媒大学承办',
+				institutionFull: undefined,
+				status: undefined,
+			},
+			{
 				period: '2026.08.11 – 2026.08.20',
 				title: '“组合与图论”暑期课程',
 				city: '北京',
@@ -339,6 +347,14 @@ export const homeContent = {
 		],
 		academicActivitiesTitle: 'Academic Activities',
 		academicActivities: [
+			{
+				period: 'Nov. 12, 2026 – Nov. 15, 2026',
+				title: '14th China National Conference on Social Media Processing (SMP 2026)',
+				city: 'Beijing',
+				institution: 'Hosted by Communication University of China',
+				institutionFull: undefined,
+				status: undefined,
+			},
 			{
 				period: 'Aug. 11, 2026 – Aug. 20, 2026',
 				title: 'Summer Course on Combinatorics and Graph Theory',
