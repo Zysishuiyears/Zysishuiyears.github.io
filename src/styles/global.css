@@ -575,7 +575,7 @@ html[lang='en'] .profile-copy h1 {
 
 .project-row {
 	display: grid;
-	grid-template-columns: 46px 1fr;
+	grid-template-columns: 46px minmax(0, 1fr);
 	gap: 0.35rem;
 	padding: 1.25rem 0 1.35rem;
 	border-bottom: 1px solid var(--border-soft);
@@ -592,7 +592,7 @@ html[lang='en'] .profile-copy h1 {
 	font-variant-numeric: tabular-nums;
 }
 
-.project-row h3 {
+.project-entry-title {
 	display: flex;
 	flex-wrap: wrap;
 	align-items: baseline;
@@ -601,6 +601,19 @@ html[lang='en'] .profile-copy h1 {
 	font-family: var(--sans);
 	font-size: 1rem;
 	font-weight: 750;
+}
+
+.project-series {
+	display: grid;
+	gap: 0.95rem;
+	margin-top: 0.35rem;
+	border-inline-start: 1px solid var(--border);
+	padding-inline-start: 0.85rem;
+}
+
+.project-series-entry + .project-series-entry {
+	padding-top: 0.95rem;
+	border-top: 1px solid var(--border-soft);
 }
 
 .project-title-link {

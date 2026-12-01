@@ -1,0 +1,31 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import type { Locale } from '../data/site';
+
+interface Props {
+	locale: Locale;
+	project: CollectionEntry<'projects'>;
+	contestLabel?: string;
+}
+
+const { locale, project, contestLabel } = Astro.props;
+const data = project.data;
+const projectBase = locale === 'zh' ? '/zh/projects' : '/projects';
+const Heading = contestLabel ? 'h4' : 'h3';
+---
+
+<p class="project-date">
+	<time datetime={data.date.toISOString()}>{data.date.getFullYear()}</time>
+	{contestLabel && <span> · {contestLabel}</span>}
+</p>
+<Heading class="project-entry-title">
+	<a class="project-title-link" href={`${projectBase}/${data.slug}/`}>{data.title[locale]}</a>
+	<span class="resource-links">
+		{data.links.paper && <span class="resource-link-shell">[<a class="resource-link" href={data.links.paper} target="_blank" rel="noreferrer">paper</a>]</span>}
+		{data.links.repo && <span class="resource-link-shell">[<a class="resource-link" href={data.links.repo} target="_blank" rel="noreferrer">code</a>]</span>}
+	</span>
+</Heading>
+<p>{data.summary[locale]}</p>
+<ul class="tag-list" aria-label={locale === 'zh' ? '项目标签' : 'Project tags'}>
+	{data.tags.slice(0, 5).map((tag) => <li>{tag}</li>)}
+</ul>

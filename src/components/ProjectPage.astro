@@ -1,5 +1,6 @@
 ---
-import type { CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { npuSchedulingSeries } from '../data/project-series';
 import type { Locale } from '../data/site';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Header from './Header.astro';
@@ -16,6 +17,9 @@ const homeHref = locale === 'zh' ? '/zh/' : '/';
 const projectBase = locale === 'zh' ? '/zh/projects' : '/projects';
 const canonicalPath = `${projectBase}/${data.slug}/`;
 const alternatePath = locale === 'zh' ? `/projects/${data.slug}/` : `/zh/projects/${data.slug}/`;
+const relatedProjects = npuSchedulingSeries.slugs.includes(data.slug)
+	? await getCollection('projects', ({ data: entry }) => entry.slug !== data.slug && npuSchedulingSeries.slugs.includes(entry.slug))
+	: [];
 const labels = locale === 'zh'
 	? {
 		back: '返回主页', problem: '问题背景', method: '数学与算法方法', role: '个人贡献', result: '结果与产出', workflow: '方法流程', technology: '技术与方法', repo: '查看代码仓库', paper: '查看论文', external: '在新窗口打开',
@@ -65,6 +69,15 @@ const labels = locale === 'zh'
 					))}
 				</ol>
 			</section>
+
+			{relatedProjects.length > 0 && (
+				<section class="workflow-section" data-reveal>
+					<h2>{locale === 'zh' ? '同系列项目' : 'Related Project in This Series'}</h2>
+					{relatedProjects.map(({ data: entry }) => (
+						<p><a href={`${projectBase}/${entry.slug}/`}>{entry.date.getFullYear()} · {entry.title[locale]}</a></p>
+					))}
+				</section>
+			)}
 
 			<footer class="project-footer">
 				<a class="back-link" href={`${homeHref}#projects`}><span aria-hidden="true">←</span> {labels.back}</a>
