@@ -1,7 +1,7 @@
 export type Locale = 'zh' | 'en';
 
 export const siteUrl = 'https://zysishuiyears.github.io';
-export const publicEmail = 'jiangzhengxuoucstu@163.com';
+export const publicEmail = 'jiangzx@mail.nankai.edu.cn';
 export const githubUrl = 'https://github.com/Zysishuiyears';
 export const nankaiMathUrl = 'https://math.nankai.edu.cn/';
 export const advisorUrl = 'https://www.lijiaao-dm-nk.com/';
@@ -60,7 +60,7 @@ export const navItems = {
 
 export const homeContent = {
 	zh: {
-		profileLocation: '天津，中国',
+		profileLocation: '中国 北京',
 		profileInstitution: '南开大学数学科学学院',
 		availability: '欢迎公开合作',
 		aboutTitle: '关于我',
@@ -234,7 +234,7 @@ export const homeContent = {
 		githubLabel: 'GitHub',
 	},
 	en: {
-		profileLocation: 'Tianjin, China',
+		profileLocation: 'Beijing, China',
 		profileInstitution: 'School of Mathematical Sciences, Nankai University',
 		availability: 'Open to collaboration',
 		aboutTitle: 'About Me',

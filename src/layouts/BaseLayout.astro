@@ -1,6 +1,6 @@
 ---
 import '../styles/global.css';
-import { localeMeta, siteUrl, type Locale } from '../data/site';
+import { localeMeta, publicEmail, siteUrl, type Locale } from '../data/site';
 
 interface Props {
 	locale: Locale;
@@ -26,7 +26,7 @@ const personSchema = {
 	name: 'Zhengxu Jiang',
 	alternateName: '姜政旭',
 	url: siteUrl,
-	email: 'mailto:jiangzhengxuoucstu@163.com',
+	email: `mailto:${publicEmail}`,
 	affiliation: {
 		'@type': 'CollegeOrUniversity',
 		name: 'Nankai University',
