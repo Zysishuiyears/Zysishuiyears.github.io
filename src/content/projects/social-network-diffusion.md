@@ -56,4 +56,9 @@ tags:
   - k-core
 links:
   repo: https://github.com/Zysishuiyears/scream-effect-propagation-simulation
+media:
+  - src: /figures/information-cocoon.webp
+    alt:
+      zh: 信息茧房仿真中按传播层级划分的链状网络
+      en: A chain-structured network organized by diffusion layer in the information cocoon simulation
 ---

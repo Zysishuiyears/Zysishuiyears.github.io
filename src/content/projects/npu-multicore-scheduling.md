@@ -49,4 +49,9 @@ tags:
   - Combinatorial Optimization
 links:
   repo: https://github.com/Kk111777/HuaweiCup2026A
+media:
+  - src: /figures/npu-scheduling-2026.webp
+    alt:
+      zh: 多核 NPU 的三种数据通信与多级缓存复用场景示意
+      en: Three multicore NPU scenarios for data communication and multilevel cache reuse
 ---

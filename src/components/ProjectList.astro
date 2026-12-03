@@ -18,25 +18,21 @@ const seriesOffset = seriesProjects.length ? 1 : 0;
 <div class="project-list">
 	{seriesProjects.length > 0 && (
 		<section class="project-row" aria-labelledby="npu-series-heading" data-reveal style="--reveal-order: 0">
-			<div class="project-index" aria-hidden="true">01</div>
-			<div class="project-body">
-				<h3 id="npu-series-heading" class="project-entry-title">{npuSchedulingSeries.title[locale]}</h3>
-				<p><strong>{npuSchedulingSeries.role[locale]}</strong></p>
-				<p>{npuSchedulingSeries.summary[locale]}</p>
-				<div class="project-series">
-					{seriesProjects.map((project) => (
-						<article class="project-series-entry">
-							<ProjectSummary locale={locale} project={project} contestLabel={npuSchedulingSeries.contestLabel[locale]} />
-						</article>
-					))}
-				</div>
+			<h3 id="npu-series-heading" class="project-entry-title">{npuSchedulingSeries.title[locale]}</h3>
+			<p><strong>{npuSchedulingSeries.role[locale]}</strong></p>
+			<p>{npuSchedulingSeries.summary[locale]}</p>
+			<div class="project-series">
+				{seriesProjects.map((project) => (
+					<article class="project-series-entry">
+						<ProjectSummary locale={locale} project={project} contestLabel={npuSchedulingSeries.contestLabel[locale]} />
+					</article>
+				))}
 			</div>
 		</section>
 	)}
 	{otherProjects.map((project, index) => (
 		<article class="project-row" data-reveal style={`--reveal-order: ${index + seriesOffset}`}>
-			<div class="project-index" aria-hidden="true">{String(index + seriesOffset + 1).padStart(2, '0')}</div>
-			<div class="project-body"><ProjectSummary locale={locale} project={project} /></div>
+			<ProjectSummary locale={locale} project={project} />
 		</article>
 	))}
 </div>

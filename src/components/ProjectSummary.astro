@@ -12,21 +12,27 @@ const { locale, project, contestLabel } = Astro.props;
 const data = project.data;
 const projectBase = locale === 'zh' ? '/zh/projects' : '/projects';
 const Heading = contestLabel ? 'h4' : 'h3';
+const figure = data.media[0];
 ---
 
-<p class="project-date">
-	<time datetime={data.date.toISOString()}>{data.date.getFullYear()}</time>
-	{contestLabel && <span> · {contestLabel}</span>}
-</p>
-<Heading class="project-entry-title">
-	<a class="project-title-link" href={`${projectBase}/${data.slug}/`}>{data.title[locale]}</a>
-	<span class="resource-links">
-		{data.links.paper && <span class="resource-link-shell">[<a class="resource-link" href={data.links.paper} target="_blank" rel="noreferrer">paper</a>]</span>}
-		{data.links.repo && <span class="resource-link-shell">[<a class="resource-link" href={data.links.repo} target="_blank" rel="noreferrer">code</a>]</span>}
-	</span>
-</Heading>
-<p>{data.highlight && <><strong>{locale === 'zh' ? '项目内容' : 'Approach'}</strong> · </>}{data.summary[locale]}</p>
-{data.highlight && <p><strong>{locale === 'zh' ? '项目成果' : 'Results'}</strong> · {data.highlight[locale]}</p>}
-<ul class="tag-list" aria-label={locale === 'zh' ? '项目标签' : 'Project tags'}>
-	{data.tags.slice(0, 5).map((tag) => <li>{tag}</li>)}
-</ul>
+<div class:list={['project-preview', { 'project-preview--text-only': !figure }]}>
+	{figure && <img class="project-preview-image" src={figure.src} alt={figure.alt[locale]} loading="lazy" decoding="async" />}
+	<div class="project-preview-heading">
+		<Heading class="project-entry-title">
+			<a class="project-title-link" href={`${projectBase}/${data.slug}/`}>{data.title[locale]}</a>
+			<span class="resource-links">
+				{data.links.paper && <span class="resource-link-shell">[<a class="resource-link" href={data.links.paper} target="_blank" rel="noreferrer">paper</a>]</span>}
+				{data.links.repo && <span class="resource-link-shell">[<a class="resource-link" href={data.links.repo} target="_blank" rel="noreferrer">code</a>]</span>}
+			</span>
+		</Heading>
+		{contestLabel && <div class="project-contest-label">{contestLabel}</div>}
+	</div>
+	<time class="project-preview-date" datetime={data.date.toISOString().slice(0, 10)}>{data.date.getUTCFullYear()}</time>
+	<div class="project-preview-details">
+		<p>{data.highlight && <><strong>{locale === 'zh' ? '项目内容' : 'Approach'}</strong> · </>}{data.summary[locale]}</p>
+		{data.highlight && <p><strong>{locale === 'zh' ? '项目成果' : 'Results'}</strong> · {data.highlight[locale]}</p>}
+		<ul class="tag-list" aria-label={locale === 'zh' ? '项目标签' : 'Project tags'}>
+			{data.tags.slice(0, 5).map((tag) => <li>{tag}</li>)}
+		</ul>
+	</div>
+</div>

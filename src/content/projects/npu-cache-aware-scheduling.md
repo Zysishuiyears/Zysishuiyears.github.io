@@ -49,4 +49,9 @@ tags:
   - Python
 links:
   repo: https://github.com/Zysishuiyears/2025Huaweicup_Cachenpuscheduling
+media:
+  - src: /figures/npu-scheduling-2025.webp
+    alt:
+      zh: 单核 NPU 计算图中的算子和内存操作依赖
+      en: Operator and memory-operation dependencies in a single-core NPU computation graph
 ---
