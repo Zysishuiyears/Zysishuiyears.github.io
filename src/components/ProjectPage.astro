@@ -58,7 +58,10 @@ const labels = locale === 'zh'
 				<section data-reveal><h2>{labels.problem}</h2><p>{data.problem[locale]}</p></section>
 				<section data-reveal><h2>{labels.method}</h2><p>{data.method[locale]}</p></section>
 				<section data-reveal><h2>{labels.role}</h2><p>{data.role[locale]}</p></section>
-				<section data-reveal><h2>{labels.result}</h2><p>{data.results[locale]}</p></section>
+				<section data-reveal>
+					<h2>{labels.result}</h2>
+					<p>{data.highlight && <>{data.highlight[locale]}{' '}</>}{data.results[locale]}</p>
+				</section>
 			</div>
 
 			<section class="workflow-section" data-reveal>

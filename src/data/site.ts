@@ -84,13 +84,13 @@ export const homeContent = {
 			{
 				title: '智能体强化学习与自进化',
 				topics: [
-					{ title: '信用分配', description: '在稀疏终局奖励下，从任务结果构造动作级学习信号。' },
-					{ title: '记忆与技能演化', description: '从交互轨迹中提炼可复用经验，持续更新智能体的记忆与技能。' },
+					{ title: '信用分配机制', description: '在长程交互任务中，基于稀疏的终局奖励设计动作级奖励信号，以提升智能体的能力上限。' },
+					{ title: '记忆与技能演化', description: '从交互中提炼经验，设计高效的智能体记忆组织与技能演化框架。' },
 				],
 			},
 			{
 				title: '结构图论与组合优化',
-				description: '关注与圈结构、符号图等附加条件相关的染色问题，以及相应图类的结构性质。',
+				description: '关注特殊约束下的图染色问题，以及组合优化与计算辅助推理在结构图论中的应用。',
 			},
 		],
 		internshipsTitle: '实习经历',
@@ -222,9 +222,9 @@ export const homeContent = {
 		skillsTitle: '技术能力',
 		skills: [
 			{ label: '智能体强化学习', value: 'verl、verl-agent、PPO、GRPO' },
-			{ label: '算法、优化与机器学习', value: 'NetworkX、图算法、SAT/SMT、IP/MILP、NP-hard 问题启发式算法、计算图调度；神经网络、CNN/RNN/LSTM、GNN、Transformer、HMM；PyTorch、TensorFlow' },
+			{ label: '算法、优化与机器学习', value: '图算法、SAT/SMT、IP/MILP、NP-hard 问题启发式算法、计算图调度；神经网络、CNN/RNN/LSTM、GNN、Transformer、HMM' },
 			{ label: '英语能力', value: 'CET-6 517；具备良好的学术英语阅读、写作与展示能力，可制作英文学术海报' },
-			{ label: '工具', value: 'SSH、Git/GitHub、Linux、LaTeX、Codex 等 AI 工具的高效应用' },
+			{ label: '工具与框架', value: 'SSH、Python、PyTorch、NetworkX、Git/GitHub、Linux、LaTeX、TensorFlow、Codex 等 AI 工具的高效应用' },
 		],
 		newsTitle: '动态',
 		news: [
@@ -267,13 +267,13 @@ export const homeContent = {
 			{
 				title: 'Reinforcement Learning and Self-Evolution in Agents',
 				topics: [
-					{ title: 'Credit Assignment', description: 'Deriving action-level learning signals from sparse terminal rewards.' },
-					{ title: 'Memory & Skill Evolution', description: 'Distilling reusable experience from interaction trajectories to continually update agent memory and skills.' },
+					{ title: 'Credit Assignment', description: 'Designing action-level reward signals from sparse terminal rewards in long-horizon interactive tasks to improve agents’ capabilities.' },
+					{ title: 'Memory & Skill Evolution', description: 'Distilling experience from interactions and designing efficient ways to organize agent memory and evolve skills.' },
 				],
 			},
 			{
 				title: 'Structural Graph Theory and Combinatorial Optimization',
-				description: 'Coloring problems with additional conditions involving cycle structures, signed graphs, and the structural properties of related graph classes.',
+				description: 'Graph coloring under special constraints and applications of combinatorial optimization and computer-assisted reasoning to structural graph theory.',
 			},
 		],
 		internshipsTitle: 'Research Experience',
@@ -405,9 +405,9 @@ export const homeContent = {
 		skillsTitle: 'Skills',
 		skills: [
 			{ label: 'Agentic reinforcement learning', value: 'verl, verl-agent, PPO, GRPO' },
-			{ label: 'Algorithms, optimization, and machine learning', value: 'NetworkX, graph algorithms, SAT/SMT, IP/MILP, NP-hard heuristics, and computational-graph scheduling; neural networks, CNN/RNN/LSTM, GNNs, Transformers, and HMMs; PyTorch and TensorFlow' },
+			{ label: 'Algorithms, optimization, and machine learning', value: 'Graph algorithms, SAT/SMT, IP/MILP, NP-hard heuristics, computational-graph scheduling, neural networks, CNN/RNN/LSTM, GNNs, Transformers, and HMMs' },
 			{ label: 'English', value: 'CET-6: 517; strong academic English for reading, writing, and presentation, including English academic posters' },
-			{ label: 'Tools', value: 'SSH, Git/GitHub, Linux, LaTeX, and effective use of Codex and other AI tools' },
+			{ label: 'Tools and frameworks', value: 'SSH, Python, PyTorch, NetworkX, Git/GitHub, Linux, LaTeX, TensorFlow, and effective use of Codex and other AI tools' },
 		],
 		newsTitle: 'News',
 		news: [
