@@ -685,13 +685,6 @@ html[lang='en'] .profile-copy h1 {
 	object-fit: contain;
 }
 
-.project-preview-figure figcaption {
-	margin-top: 0.3rem;
-	color: var(--text-faint);
-	font-size: 0.7rem;
-	line-height: 1.45;
-}
-
 .project-preview-heading {
 	grid-area: heading;
 }
