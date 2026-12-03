@@ -73,7 +73,9 @@ export const homeContent = {
 			research: {
 				before: '我目前的研究聚焦于',
 				reinforcementLearning: '智能体强化学习',
-				after: '，重点关注长程交互任务中的信用分配。同时，我的数学研究方向为图论与组合优化，主要关注特殊的图染色问题，例如涉及彩虹圈、禁止子图等结构条件的边染色，以及组合优化工具在结构图论问题中的应用。',
+				beforeCredit: '，重点关注长程交互任务中的',
+				creditAssignment: '信用分配',
+				after: '。同时，我的数学研究方向为图论与组合优化，主要关注特殊的图染色问题，例如涉及彩虹圈、禁止子图等结构条件的边染色，以及组合优化工具在结构图论问题中的应用。',
 			},
 			background: '此前，我毕业于中国海洋大学，获得数学荣誉学士学位，从事复杂网络上动态建模方向的研究，例如图上信息流动与实体状态演化，并尝试解决富有实际意义的问题。如果你对这些领域感兴趣，欢迎随时联系我！',
 		},
@@ -219,8 +221,14 @@ export const homeContent = {
 		],
 		skillsTitle: '技术能力',
 		skills: [
-			{ label: '智能体强化学习', value: 'verl、verl-agent、PPO、GRPO' },
-			{ label: '算法、优化与机器学习', value: '图算法、SAT/SMT、IP/MILP、NP-hard 问题启发式算法、计算图调度；神经网络、CNN/RNN/LSTM、GNN、Transformer、HMM' },
+			{
+				label: '模型与算法',
+				groups: [
+					{ label: '智能体强化学习', value: 'verl、verl-agent、PPO、GRPO' },
+					{ label: '图算法与组合优化', value: '图算法、SAT/SMT、IP/MILP、NP-hard 问题启发式算法、计算图调度' },
+					{ label: '机器学习', value: '神经网络、CNN/RNN/LSTM、GNN、Transformer、HMM' },
+				],
+			},
 			{ label: '英语能力', value: 'CET-6 517；具备良好的学术英语阅读、写作与展示能力，可制作英文学术海报' },
 			{ label: '工具与框架', value: 'SSH、Python、PyTorch、NetworkX、Git/GitHub、Linux、LaTeX、TensorFlow、Codex 等 AI 工具的高效应用' },
 		],
@@ -254,7 +262,9 @@ export const homeContent = {
 			research: {
 				before: 'My current research focuses on ',
 				reinforcementLearning: 'agentic reinforcement learning',
-				after: ', particularly credit assignment in long-horizon interactive tasks. Alongside this work, my mathematical research lies in graph theory and combinatorial optimization. I study graph-coloring problems with special constraints, such as edge colorings involving rainbow cycles or forbidden subgraphs, as well as the use of combinatorial optimization tools in structural graph theory.',
+				beforeCredit: ', particularly ',
+				creditAssignment: 'credit assignment',
+				after: ' in long-horizon interactive tasks. Alongside this work, my mathematical research lies in graph theory and combinatorial optimization. I study graph-coloring problems with special constraints, such as edge colorings involving rainbow cycles or forbidden subgraphs, as well as the use of combinatorial optimization tools in structural graph theory.',
 			},
 			background: 'I graduated from Ocean University of China with an honors bachelor’s degree in mathematics, where I worked on dynamic modeling over complex networks, including information flow on graphs and the evolution of entity states, to address problems with practical significance. If you are interested in these areas, please feel free to contact me!',
 		},
@@ -400,8 +410,14 @@ export const homeContent = {
 		],
 		skillsTitle: 'Skills',
 		skills: [
-			{ label: 'Agentic reinforcement learning', value: 'verl, verl-agent, PPO, GRPO' },
-			{ label: 'Algorithms, optimization, and machine learning', value: 'Graph algorithms, SAT/SMT, IP/MILP, NP-hard heuristics, computational-graph scheduling, neural networks, CNN/RNN/LSTM, GNNs, Transformers, and HMMs' },
+			{
+				label: 'Models and algorithms',
+				groups: [
+					{ label: 'Agentic reinforcement learning', value: 'verl, verl-agent, PPO, GRPO' },
+					{ label: 'Graph algorithms and combinatorial optimization', value: 'Graph algorithms, SAT/SMT, IP/MILP, heuristics for NP-hard problems, and computation graph scheduling' },
+					{ label: 'Machine learning', value: 'Neural networks, CNN/RNN/LSTM, GNNs, Transformers, and HMMs' },
+				],
+			},
 			{ label: 'English', value: 'CET-6: 517; strong academic English for reading, writing, and presentation, including English academic posters' },
 			{ label: 'Tools and frameworks', value: 'SSH, Python, PyTorch, NetworkX, Git/GitHub, Linux, LaTeX, TensorFlow, and effective use of Codex and other AI tools' },
 		],

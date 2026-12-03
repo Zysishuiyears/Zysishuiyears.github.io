@@ -34,7 +34,7 @@ const educationBase = locale === 'zh' ? '/zh/education' : '/education';
 					{content.intro.beforeInstitution}<a class="about-link" href={nankaiMathUrl} target="_blank" rel="noreferrer">{content.intro.institutionLabel}</a>{content.intro.beforeAdvisor}<a class="about-link" href={advisorUrl} target="_blank" rel="noreferrer">{content.intro.advisorLabel}</a>{content.intro.afterAdvisor}
 				</p>
 				<p>
-					{content.intro.research.before}<strong>{content.intro.research.reinforcementLearning}</strong>{content.intro.research.after}
+					{content.intro.research.before}<strong>{content.intro.research.reinforcementLearning}</strong>{content.intro.research.beforeCredit}<strong>{content.intro.research.creditAssignment}</strong>{content.intro.research.after}
 				</p>
 				<p>{content.intro.background}</p>
 			</section>
@@ -172,7 +172,16 @@ const educationBase = locale === 'zh' ? '/zh/education' : '/education';
 			<section class="content-section" aria-labelledby="skills-heading">
 				<SectionHeading id="skills" title={content.skillsTitle} icon="🛠️" />
 				<dl class="skills-list">
-					{content.skills.map((skill) => <div data-reveal><dt>{skill.label}</dt><dd>{skill.value}</dd></div>)}
+					{content.skills.map((skill) => (
+						<div data-reveal>
+							<dt>{skill.label}</dt>
+							<dd>
+								{'groups' in skill
+									? skill.groups.map((group) => <p class="skill-group"><strong>{group.label}</strong> · {group.value}</p>)
+									: skill.value}
+							</dd>
+						</div>
+					))}
 				</dl>
 			</section>
 

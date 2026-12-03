@@ -5,8 +5,8 @@ title:
   zh: 面向 NPU 计算图的多核调度与存储优化
   en: Multicore Scheduling and Memory Optimization for NPU Computation Graphs
 summary:
-  zh: 将 2025 年的核内调度问题扩展到多核 NPU，联合考虑子图划分、核心分配与执行顺序，在片上容量和共享带宽受限时减少执行周期与数据搬运。
-  en: Extends the 2025 intra-core scheduling problem to multicore NPUs, jointly considering graph partitioning, core assignment, and execution order to reduce execution cycles and data movement under on-chip capacity and shared bandwidth constraints.
+  zh: 将 2025 年的核内调度扩展到神经网络推理中的多核 NPU 调度，在片上 L1/UB 容量、共享 DDR 带宽和只读 L2 缓存约束下，协同优化计算图划分、核心分配与核内执行顺序。基于拓扑结构与收益评估设计启发式图划分算法，再结合动态规划局部重排、分层邻域搜索及分支定界下界剪枝减少执行周期与数据搬运。
+  en: We extended the 2025 intra-core scheduling problem to multicore scheduling for neural network inference. Under on-chip L1 and UB capacity, shared DDR bandwidth, and read-only L2 cache constraints, we jointly optimized computation graph partitioning, core assignment, and execution order within each core. We used a graph partitioning heuristic guided by topology and estimated gains, together with dynamic programming for local reordering, layered neighborhood search, and lower-bound pruning in branch and bound.
 highlight:
   zh: 在 5 核配置下取得最高 4.30× 的平均加速比，引入共享 L2 后达 4.68×，同时降低了额外数据搬运量。团队获 2026 年华为杯全国三等奖。
   en: On five cores, the best average speedup was 4.30×, reaching 4.68× with shared L2. The approach also reduced additional data movement. The team won a National Third Prize in the 2026 Huawei Cup.

@@ -982,6 +982,14 @@ abbr.activity-detail {
 	font-size: 0.84rem;
 }
 
+.skill-group {
+	margin: 0;
+}
+
+.skill-group + .skill-group {
+	margin-top: 0.25rem;
+}
+
 .news-list {
 	display: grid;
 }

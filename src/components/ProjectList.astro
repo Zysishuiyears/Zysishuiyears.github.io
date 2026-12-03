@@ -21,6 +21,7 @@ const seriesOffset = seriesProjects.length ? 1 : 0;
 			<div class="project-index" aria-hidden="true">01</div>
 			<div class="project-body">
 				<h3 id="npu-series-heading" class="project-entry-title">{npuSchedulingSeries.title[locale]}</h3>
+				<p><strong>{npuSchedulingSeries.role[locale]}</strong></p>
 				<p>{npuSchedulingSeries.summary[locale]}</p>
 				<div class="project-series">
 					{seriesProjects.map((project) => (
