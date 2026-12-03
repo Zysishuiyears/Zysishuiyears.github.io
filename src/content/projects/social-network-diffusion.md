@@ -57,8 +57,11 @@ tags:
 links:
   repo: https://github.com/Zysishuiyears/scream-effect-propagation-simulation
 media:
-  - src: /figures/information-cocoon.webp
+  - src: /figures/scream-effect-social-network.webp
     alt:
-      zh: 信息茧房仿真中按传播层级划分的链状网络
-      en: A chain-structured network organized by diffusion layer in the information cocoon simulation
+      zh: 《尖叫效应传播机制及仿真研究》图 1：不同颜色标示社交网络中的节点群
+      en: "Figure 1 of the scream-effect paper: a social network with color-coded clusters"
+    caption:
+      zh: 《尖叫效应传播机制及仿真研究》图 1，原图引自张国防、徐建民（2023）。
+      en: "Figure 1 from the scream-effect paper, originally credited to Guofang Zhang and Jianmin Xu (2023)."
 ---

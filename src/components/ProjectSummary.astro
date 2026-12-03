@@ -16,7 +16,6 @@ const figure = data.media[0];
 ---
 
 <div class:list={['project-preview', { 'project-preview--text-only': !figure }]}>
-	{figure && <img class="project-preview-image" src={figure.src} alt={figure.alt[locale]} loading="lazy" decoding="async" />}
 	<div class="project-preview-heading">
 		<Heading class="project-entry-title">
 			<a class="project-title-link" href={`${projectBase}/${data.slug}/`}>{data.title[locale]}</a>
@@ -28,6 +27,20 @@ const figure = data.media[0];
 		{contestLabel && <div class="project-contest-label">{contestLabel}</div>}
 	</div>
 	<time class="project-preview-date" datetime={data.date.toISOString().slice(0, 10)}>{data.date.getUTCFullYear()}</time>
+	{figure && (
+		<figure class="project-preview-figure">
+			<a
+				class="project-preview-image-link"
+				href={figure.src}
+				target="_blank"
+				rel="noreferrer"
+				aria-label={locale === 'zh' ? `查看原图：${figure.alt.zh}（新标签页）` : `View full-size image: ${figure.alt.en} (opens in a new tab)`}
+			>
+				<img class="project-preview-image" src={figure.src} alt={figure.alt[locale]} loading="lazy" decoding="async" />
+			</a>
+			{figure.caption && <figcaption>{figure.caption[locale]}</figcaption>}
+		</figure>
+	)}
 	<div class="project-preview-details">
 		<p>{data.highlight && <><strong>{locale === 'zh' ? '项目内容' : 'Approach'}</strong> · </>}{data.summary[locale]}</p>
 		{data.highlight && <p><strong>{locale === 'zh' ? '项目成果' : 'Results'}</strong> · {data.highlight[locale]}</p>}
