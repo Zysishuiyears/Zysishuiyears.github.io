@@ -26,6 +26,7 @@ const Heading = contestLabel ? 'h4' : 'h3';
 	</span>
 </Heading>
 <p>{data.summary[locale]}</p>
+{data.highlight && <p>{data.highlight[locale]}</p>}
 <ul class="tag-list" aria-label={locale === 'zh' ? '项目标签' : 'Project tags'}>
 	{data.tags.slice(0, 5).map((tag) => <li>{tag}</li>)}
 </ul>

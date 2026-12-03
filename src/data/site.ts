@@ -13,9 +13,9 @@ export const localeMeta = {
 		htmlLang: 'zh-CN',
 		name: '姜政旭',
 		englishName: 'Zhengxu Jiang',
-		title: '姜政旭 | 图论、组合优化与图算法',
+		title: '姜政旭 | 智能体强化学习与组合优化',
 		description:
-			'南开大学应用数学硕士研究生，研究结构图论、带约束的图染色与组合优化，并关注复杂网络建模及应用。',
+			'南开大学应用数学硕士研究生，关注智能体强化学习中的信用分配、记忆与技能演化，以及结构图论与组合优化。',
 	},
 	en: {
 		label: 'English',
@@ -23,9 +23,9 @@ export const localeMeta = {
 		htmlLang: 'en',
 		name: 'Zhengxu Jiang',
 		englishName: '姜政旭',
-		title: 'Zhengxu Jiang | Graph Theory and Combinatorial Optimization',
+		title: 'Zhengxu Jiang | Agentic RL & Combinatorial Optimization',
 		description:
-			'M.S. student in Applied Mathematics at Nankai University working on structural graph theory, graph coloring, combinatorial optimization, and graph algorithms.',
+			'M.S. student in Applied Mathematics at Nankai University studying credit assignment, memory and skill evolution in agents, structural graph theory, and combinatorial optimization.',
 	},
 } as const;
 
@@ -83,7 +83,10 @@ export const homeContent = {
 		focusAreas: [
 			{
 				title: '智能体强化学习与自进化',
-				description: '关注智能体如何从交互反馈、记忆和经验中持续获得新能力，重点研究强化学习中的信用分配、技能学习与复用，以及策略与记忆的协同优化；探索结构化表示对经验组织、推理和持续适应的作用。',
+				topics: [
+					{ title: '信用分配', description: '在稀疏终局奖励下，从任务结果构造动作级学习信号。' },
+					{ title: '记忆与技能演化', description: '从交互轨迹中提炼可复用经验，持续更新智能体的记忆与技能。' },
+				],
 			},
 			{
 				title: '结构图论与组合优化',
@@ -218,14 +221,18 @@ export const homeContent = {
 		],
 		skillsTitle: '技术能力',
 		skills: [
-			{ label: '算法、优化与机器学习', value: '图算法、SAT/SMT、IP/MILP、NP-hard 问题启发式算法、计算图调度；神经网络、CNN/RNN/LSTM、GNN、Transformer、HMM；PyTorch、TensorFlow' },
+			{ label: '智能体强化学习', value: 'verl、verl-agent、PPO、GRPO' },
+			{ label: '算法、优化与机器学习', value: 'NetworkX、图算法、SAT/SMT、IP/MILP、NP-hard 问题启发式算法、计算图调度；神经网络、CNN/RNN/LSTM、GNN、Transformer、HMM；PyTorch、TensorFlow' },
 			{ label: '英语能力', value: 'CET-6 517；具备良好的学术英语阅读、写作与展示能力，可制作英文学术海报' },
 			{ label: '工具', value: 'SSH、Git/GitHub、Linux、LaTeX、Codex 等 AI 工具的高效应用' },
 		],
 		newsTitle: '动态',
 		news: [
+			{ date: '2026.11', text: '团队获 2026 年“华为杯”中国研究生数学建模竞赛全国三等奖（A 题）。' },
+			{ date: '2026.11', text: '在北京参加第十四届全国社会媒体处理大会（SMP 2026）。' },
 			{ date: '2026.09', text: '论文 “B-coloring of K₂,ₜ-free planar graphs” 上线 arXiv。' },
 			{ date: '2026.08', text: '论文 “B-coloring of grid graphs” 上线 arXiv。' },
+			{ date: '2026.08', text: '加入清华大学自然语言处理与社会人文计算实验室（THUNLP），担任科研实习生。' },
 			{ date: '2025.11', text: '获得“华为杯”研究生数学建模竞赛全国三等奖。' },
 			{ date: '2025.09', text: '进入南开大学攻读应用数学硕士学位。' },
 			{ date: '2025.05', text: '获中国海洋大学理学荣誉学士；本科毕业论文获评校级优秀本科毕业论文。' },
@@ -259,7 +266,10 @@ export const homeContent = {
 		focusAreas: [
 			{
 				title: 'Reinforcement Learning and Self-Evolution in Agents',
-				description: 'Studying how agents continually acquire new capabilities from interaction feedback, memory, and experience, with a focus on credit assignment in reinforcement learning, skill learning and reuse, and joint optimization of policies and memory. Exploring structured representations for organizing experience, reasoning, and continual adaptation.',
+				topics: [
+					{ title: 'Credit Assignment', description: 'Deriving action-level learning signals from sparse terminal rewards.' },
+					{ title: 'Memory & Skill Evolution', description: 'Distilling reusable experience from interaction trajectories to continually update agent memory and skills.' },
+				],
 			},
 			{
 				title: 'Structural Graph Theory and Combinatorial Optimization',
@@ -394,14 +404,18 @@ export const homeContent = {
 		],
 		skillsTitle: 'Skills',
 		skills: [
-			{ label: 'Algorithms, optimization, and machine learning', value: 'Graph algorithms, SAT/SMT, IP/MILP, NP-hard heuristics, and computational-graph scheduling; neural networks, CNN/RNN/LSTM, GNNs, Transformers, and HMMs; PyTorch and TensorFlow' },
+			{ label: 'Agentic reinforcement learning', value: 'verl, verl-agent, PPO, GRPO' },
+			{ label: 'Algorithms, optimization, and machine learning', value: 'NetworkX, graph algorithms, SAT/SMT, IP/MILP, NP-hard heuristics, and computational-graph scheduling; neural networks, CNN/RNN/LSTM, GNNs, Transformers, and HMMs; PyTorch and TensorFlow' },
 			{ label: 'English', value: 'CET-6: 517; strong academic English for reading, writing, and presentation, including English academic posters' },
 			{ label: 'Tools', value: 'SSH, Git/GitHub, Linux, LaTeX, and effective use of Codex and other AI tools' },
 		],
 		newsTitle: 'News',
 		news: [
+			{ date: '2026.11', text: 'Our team won a National Third Prize for Problem A in the 2026 Huawei Cup China Postgraduate Mathematical Contest in Modeling.' },
+			{ date: '2026.11', text: 'Attended the 14th China National Conference on Social Media Processing (SMP 2026) in Beijing.' },
 			{ date: '2026.09', text: 'Posted “B-coloring of K₂,ₜ-free planar graphs” on arXiv.' },
 			{ date: '2026.08', text: 'Posted “B-coloring of grid graphs” on arXiv.' },
+			{ date: '2026.08', text: 'Joined the Tsinghua University Natural Language Processing and Social Computing Lab (THUNLP) as a research intern.' },
 			{ date: '2025.11', text: 'Won a National Third Prize in the China Postgraduate Mathematical Contest in Modeling.' },
 			{ date: '2025.09', text: 'Began M.S. studies in Applied Mathematics at Nankai University.' },
 			{ date: '2025.05', text: 'Graduated from Ocean University of China with an Honorary B.S.; the undergraduate thesis was recognized as an Outstanding Undergraduate Thesis by the university.' },

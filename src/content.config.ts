@@ -19,6 +19,7 @@ const projects = defineCollection({
 		date: z.coerce.date(),
 		title: localizedText,
 		summary: localizedText,
+		highlight: localizedText.optional(),
 		problem: localizedText,
 		method: localizedText,
 		results: localizedText,
