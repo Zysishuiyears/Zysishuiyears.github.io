@@ -71,20 +71,18 @@ export const homeContent = {
 			advisorLabel: '李佳傲教授',
 			afterAdvisor: '。',
 			research: {
-				before: '目前我主要致力于智能体的',
-				selfImprovement: '自进化',
-				between: '和',
-				reinforcementLearning: '强化学习',
-				after: '机制，并研究如何更好地从反馈和记忆中持续获得新能力，如信用分配等问题，这是我当前主要聚焦的研究方向。同时，我的数学研究方向为图论与组合优化，主要关注特殊的图染色问题，例如涉及彩虹圈、禁止子图等结构条件的边染色，以及组合优化工具在结构图论问题中的应用。',
+				before: '我目前的研究聚焦于',
+				reinforcementLearning: '智能体强化学习',
+				after: '，重点关注长程交互任务中的信用分配。同时，我的数学研究方向为图论与组合优化，主要关注特殊的图染色问题，例如涉及彩虹圈、禁止子图等结构条件的边染色，以及组合优化工具在结构图论问题中的应用。',
 			},
 			background: '此前，我毕业于中国海洋大学，获得数学荣誉学士学位，从事复杂网络上动态建模方向的研究，例如图上信息流动与实体状态演化，并尝试解决富有实际意义的问题。如果你对这些领域感兴趣，欢迎随时联系我！',
 		},
 		focusTitle: '研究兴趣',
 		focusAreas: [
 			{
-				title: '智能体强化学习与自进化',
+				title: '智能体强化学习',
 				topics: [
-					{ title: '信用分配机制', description: '在长程交互任务中，基于稀疏的终局奖励设计动作级奖励信号，以提升智能体的能力上限。' },
+					{ title: '信用分配机制', description: '在长程交互任务中基于稀疏的终局奖励设计动作级奖励信号，以充分利用交互轨迹中的有效信息，提升策略学习效率与任务表现。' },
 					{ title: '记忆与技能演化', description: '从交互中提炼经验，设计高效的智能体记忆组织与技能演化框架。' },
 				],
 			},
@@ -254,20 +252,18 @@ export const homeContent = {
 			advisorLabel: 'Prof. Jiaao Li',
 			afterAdvisor: '.',
 			research: {
-				before: 'My current research focuses on the mechanisms of ',
-				selfImprovement: 'self-evolution',
-				between: ' and ',
-				reinforcementLearning: 'reinforcement learning',
-				after: ' in agents, and on how they can continually acquire new capabilities from feedback and memory, including questions of credit assignment. Alongside this work, my mathematical research lies in graph theory and combinatorial optimization. I study graph-coloring problems with special constraints, such as edge colorings involving rainbow cycles or forbidden subgraphs, as well as the use of combinatorial optimization tools in structural graph theory.',
+				before: 'My current research focuses on ',
+				reinforcementLearning: 'agentic reinforcement learning',
+				after: ', particularly credit assignment in long-horizon interactive tasks. Alongside this work, my mathematical research lies in graph theory and combinatorial optimization. I study graph-coloring problems with special constraints, such as edge colorings involving rainbow cycles or forbidden subgraphs, as well as the use of combinatorial optimization tools in structural graph theory.',
 			},
 			background: 'I graduated from Ocean University of China with an honors bachelor’s degree in mathematics, where I worked on dynamic modeling over complex networks, including information flow on graphs and the evolution of entity states, to address problems with practical significance. If you are interested in these areas, please feel free to contact me!',
 		},
 		focusTitle: 'Research Interests',
 		focusAreas: [
 			{
-				title: 'Reinforcement Learning and Self-Evolution in Agents',
+				title: 'Agentic Reinforcement Learning',
 				topics: [
-					{ title: 'Credit Assignment', description: 'Designing action-level reward signals from sparse terminal rewards in long-horizon interactive tasks to improve agents’ capabilities.' },
+					{ title: 'Credit Assignment', description: 'Designing action-level reward signals from sparse terminal rewards in long-horizon interactive tasks to make better use of information in interaction trajectories and improve policy learning efficiency and task performance.' },
 					{ title: 'Memory & Skill Evolution', description: 'Distilling experience from interactions and designing efficient ways to organize agent memory and evolve skills.' },
 				],
 			},
