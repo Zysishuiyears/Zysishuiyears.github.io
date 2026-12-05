@@ -100,10 +100,9 @@ export const homeContent = {
 			{
 				period: '2026.08 – 2026.12',
 				location: '北京 · 启元实验室',
-				institution: '清华大学计算机系 · 自然语言处理与社会人文计算实验室（THUNLP）',
+				institution: '清华大学自然语言处理与社会人文计算实验室（THUNLP）',
 				role: '科研实习生',
 				researchFocus: '智能体强化学习',
-				supervisor: '闫宇坤',
 				logoAlt: '清华大学自然语言处理与社会人文计算实验室标识',
 			},
 		],
@@ -292,10 +291,9 @@ export const homeContent = {
 			{
 				period: 'Aug. 2026 – Dec. 2026',
 				location: 'Beijing · Qiyuan Laboratory',
-				institution: 'Natural Language Processing and Social Computing Lab (THUNLP), Department of Computer Science and Technology, Tsinghua University',
+				institution: 'Tsinghua University Natural Language Processing and Social Computing Lab (THUNLP)',
 				role: 'Research Intern',
 				researchFocus: 'Agentic reinforcement learning',
-				supervisor: 'Yukun Yan',
 				logoAlt: 'Logo of the Tsinghua University Natural Language Processing and Social Computing Lab',
 			},
 		],
