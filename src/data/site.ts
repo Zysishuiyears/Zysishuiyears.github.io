@@ -15,7 +15,7 @@ export const localeMeta = {
 		englishName: 'Zhengxu Jiang',
 		title: '姜政旭 | 智能体强化学习与组合优化',
 		description:
-			'南开大学应用数学硕士研究生，关注智能体强化学习中的信用分配、记忆与技能演化，以及结构图论与组合优化。',
+			'南开大学应用数学硕士研究生，关注智能体强化学习、大语言模型后训练、图论与组合优化。',
 	},
 	en: {
 		label: 'English',
@@ -25,7 +25,7 @@ export const localeMeta = {
 		englishName: '姜政旭',
 		title: 'Zhengxu Jiang | Agentic RL & Combinatorial Optimization',
 		description:
-			'M.S. student in Applied Mathematics at Nankai University studying credit assignment, memory and skill evolution in agents, structural graph theory, and combinatorial optimization.',
+			'M.S. student in Applied Mathematics at Nankai University interested in agentic reinforcement learning, LLM post-training, graph theory, and combinatorial optimization.',
 	},
 } as const;
 
@@ -73,24 +73,26 @@ export const homeContent = {
 			research: {
 				before: '我目前的研究聚焦于',
 				reinforcementLearning: '智能体强化学习',
+				beforePostTraining: '和',
+				postTraining: '大语言模型的后训练',
 				beforeCredit: '，重点关注长程交互任务中的',
 				creditAssignment: '信用分配',
-				after: '。同时，我的数学研究方向为图论与组合优化，主要关注特殊的图染色问题，例如涉及彩虹圈、禁止子图等结构条件的边染色，以及组合优化工具在结构图论问题中的应用。',
+				after: '。同时，我的数学研究方向为图论与组合优化，主要关注特殊约束下的图染色问题，以及组合优化、计算辅助推理等工具在理论研究中的应用。',
 			},
 			background: '此前，我毕业于中国海洋大学，获得数学荣誉学士学位，从事复杂网络上动态建模方向的研究，例如图上信息流动与实体状态演化，并尝试解决富有实际意义的问题。如果你对这些领域感兴趣，欢迎随时联系我！',
 		},
 		focusTitle: '研究兴趣',
 		focusAreas: [
 			{
-				title: '智能体强化学习',
+				title: '智能体强化学习与大语言模型后训练',
 				topics: [
 					{ title: '信用分配机制', description: '在长程交互任务中基于稀疏的终局奖励设计动作级奖励信号，以充分利用交互轨迹中的有效信息，提升策略学习效率与任务表现。' },
-					{ title: '记忆与技能演化', description: '从交互中提炼经验，设计高效的智能体记忆组织与技能演化框架。' },
+					{ title: '智能体学习与自演化', description: '探索智能体如何从交互中提炼经验，并设计高效的智能体记忆组织与技能演化框架。' },
 				],
 			},
 			{
-				title: '结构图论与组合优化',
-				description: '关注特殊约束下的图染色问题，以及组合优化与计算辅助推理在结构图论中的应用。',
+				title: '图论与组合优化',
+				description: '主要关注特殊约束下的图染色问题，以及组合优化、计算辅助推理等工具在理论研究中的应用。',
 			},
 		],
 		internshipsTitle: '实习经历',
@@ -98,9 +100,10 @@ export const homeContent = {
 			{
 				period: '2026.08 – 2026.12',
 				location: '北京 · 启元实验室',
-				institution: '清华大学自然语言处理与社会人文计算实验室（THUNLP）',
+				institution: '清华大学计算机系 · 自然语言处理与社会人文计算实验室（THUNLP）',
 				role: '科研实习生',
-				description: '大模型的“知识记忆与增强”。',
+				researchFocus: '智能体强化学习',
+				supervisor: '闫宇坤',
 				logoAlt: '清华大学自然语言处理与社会人文计算实验室标识',
 			},
 		],
@@ -262,24 +265,26 @@ export const homeContent = {
 			research: {
 				before: 'My current research focuses on ',
 				reinforcementLearning: 'agentic reinforcement learning',
+				beforePostTraining: ' and ',
+				postTraining: 'large language model post-training',
 				beforeCredit: ', particularly ',
 				creditAssignment: 'credit assignment',
-				after: ' in long-horizon interactive tasks. Alongside this work, my mathematical research lies in graph theory and combinatorial optimization. I study graph-coloring problems with special constraints, such as edge colorings involving rainbow cycles or forbidden subgraphs, as well as the use of combinatorial optimization tools in structural graph theory.',
+				after: ' in long-horizon interactive tasks. My mathematical research focuses on graph coloring under special constraints and on using combinatorial optimization and computer-assisted reasoning in graph theory.',
 			},
 			background: 'I graduated from Ocean University of China with an honors bachelor’s degree in mathematics, where I worked on dynamic modeling over complex networks, including information flow on graphs and the evolution of entity states, to address problems with practical significance. If you are interested in these areas, please feel free to contact me!',
 		},
 		focusTitle: 'Research Interests',
 		focusAreas: [
 			{
-				title: 'Agentic Reinforcement Learning',
+				title: 'Agentic Reinforcement Learning and LLM Post-Training',
 				topics: [
 					{ title: 'Credit Assignment', description: 'Designing action-level reward signals from sparse terminal rewards in long-horizon interactive tasks to make better use of information in interaction trajectories and improve policy learning efficiency and task performance.' },
-					{ title: 'Memory & Skill Evolution', description: 'Distilling experience from interactions and designing efficient ways to organize agent memory and evolve skills.' },
+					{ title: 'Agent Learning and Self-Evolution', description: 'Exploring how agents distill experience from interactions and designing efficient frameworks for organizing agent memory and evolving skills.' },
 				],
 			},
 			{
-				title: 'Structural Graph Theory and Combinatorial Optimization',
-				description: 'Graph coloring under special constraints and applications of combinatorial optimization and computer-assisted reasoning to structural graph theory.',
+				title: 'Graph Theory and Combinatorial Optimization',
+				description: 'Graph coloring under special constraints and the use of combinatorial optimization and computer-assisted reasoning in theoretical research.',
 			},
 		],
 		internshipsTitle: 'Research Experience',
@@ -287,9 +292,10 @@ export const homeContent = {
 			{
 				period: 'Aug. 2026 – Dec. 2026',
 				location: 'Beijing · Qiyuan Laboratory',
-				institution: 'Tsinghua University Natural Language Processing and Social Computing Lab (THUNLP)',
+				institution: 'Natural Language Processing and Social Computing Lab (THUNLP), Department of Computer Science and Technology, Tsinghua University',
 				role: 'Research Intern',
-				description: 'Knowledge memory and enhancement for large language models.',
+				researchFocus: 'Agentic reinforcement learning',
+				supervisor: 'Yukun Yan',
 				logoAlt: 'Logo of the Tsinghua University Natural Language Processing and Social Computing Lab',
 			},
 		],
