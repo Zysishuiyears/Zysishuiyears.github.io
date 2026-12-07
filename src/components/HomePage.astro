@@ -135,7 +135,8 @@ const educationBase = locale === 'zh' ? '/zh/education' : '/education';
 						<article data-reveal>
 							<h3><span>{entry.title}</span><span class="resource-links"><span class="resource-link-shell">[<a class="resource-link" href={entry.paper} target="_blank" rel="noreferrer">paper</a>]</span></span></h3>
 							<p class="entry-meta">{entry.meta}</p>
-							<p>{entry.description}</p>
+							<p><strong>{locale === 'zh' ? '背景' : 'Background'}</strong> · {entry.background}</p>
+							<p><strong>{locale === 'zh' ? '贡献' : 'Contribution'}</strong> · {entry.contribution}</p>
 						</article>
 					))}
 				</div>

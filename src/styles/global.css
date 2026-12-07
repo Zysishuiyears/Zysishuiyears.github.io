@@ -955,9 +955,17 @@ abbr.activity-detail {
 }
 
 .compact-entry-list p {
-	margin-bottom: 0.22rem;
+	margin-bottom: 0.45rem;
 	color: var(--text-soft);
 	font-size: 0.88rem;
+}
+
+.compact-entry-list p:last-child {
+	margin-bottom: 0;
+}
+
+.compact-entry-list p strong {
+	color: var(--text);
 }
 
 .compact-entry-list .entry-meta {
